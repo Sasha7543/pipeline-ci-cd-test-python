@@ -1,0 +1,6 @@
+.venv/
+.venv-pygame/
+__pycache__/
+.pytest_cache/
+*.pyc
+reports/
